@@ -1,0 +1,25 @@
+# Apps whose name or package name contains any of these words get frozen.
+# One per line, lowercase. Add local apps you want blocked here.
+casino
+sabong
+sportsbook
+betting
+poker
+jackpot
+roulette
+baccarat
+blackjack
+lottery
+slots
+slot machine
+1xbet
+bet365
+betway
+betso88
+okbet
+jilibet
+jiliko
+pesobet
+bingoplus
+arenaplus
+gamezone

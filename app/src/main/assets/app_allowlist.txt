@@ -1,0 +1,2 @@
+# Package names that must never be frozen, even if a keyword matches.
+# Example: com.example.notgambling
